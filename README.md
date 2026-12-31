@@ -14,6 +14,17 @@
 | IssueKing Studio | 브라우저 기반 콘텐츠 제작 흐름 및 실적 CSV 분석 | [Repository](https://github.com/ygj0527-bit/ai-youtube-studio) |
 | Research Portfolio | 학습·프로젝트 기록 구조화, 콘텐츠 탐색·편집·내보내기 | 이 저장소 |
 
+## Manufacturing & Industrial Engineering Analysis (AI-assisted study)
+
+| 연구 실습 | 재검정 결과 | 세부 자료 |
+|---|---|---|
+| SECOM · 제조 불량 위험 예측 | AP 0.0853, 상위 검사 Recall 35.29%; JSON/CSV 3개 완전 일치 | [Code & report](https://github.com/ygj0527-bit/secom-quality-prediction) |
+| WM-811K · 웨이퍼 패턴 분류 | Accuracy 81.94%, Macro-F1 0.7955; 집계 지표 및 혼동행렬 재현 | [Code & report](https://github.com/ygj0527-bit/wm811k-wafer-defect-classification) |
+| C-MAPSS · 잔여수명 예측 | RMSE 29.46, MAE 21.39; 기준 대비 RMSE 26.1% 감소 | [Code & report](https://github.com/ygj0527-bit/cmapss-rul-prediction) |
+| JobShop · 생산 일정 최적화 | 3개 최적성 증명 재현, 24개 일정 독립 검증 | [Code & report](https://github.com/ygj0527-bit/jobshop-scheduling-optimization) |
+
+2026-12-31 원자료를 다시 확보하고 고정 해시를 검증한 뒤 AI 지원 실행 환경에서 재학습·재현했다. 개인 독립 수행 및 검증·면접 설명은 별도 실습이며, 실제 기업 배포 성능 또는 새로운 학술 연구 결과로 주장하지 않는다. 제한 사항과 재현 불일치 사항은 각 저장소의 보고서에 명시했다.
+
 ## 관심 분야
 
 - **품질·제조:** 품질관리, 불량 예측, 제조 센서 데이터 분석
